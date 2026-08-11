@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883371832789",
+    "project_id": "location-sharing-app-94279",
+    "storage_bucket": "location-sharing-app-94279.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883371832789:android:51b9d8062b71b271c9b95c",
+        "android_client_info": {
+          "package_name": "com.Tammam.locationsharingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5ZHyfxm8cZb_7P-xpUGgMlT68BXAODDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
